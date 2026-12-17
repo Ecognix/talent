@@ -1,4 +1,5 @@
 import "./globals.css";
+import { SiteHeader, SiteFooter } from "../components/SiteShell";
 
 export const metadata = {
   title: "Vani House | 360° Talent Management & Live Concert House · Guwahati & Pan-India",
@@ -18,7 +19,11 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <SiteHeader />
+        <main>{children}</main>
+        <SiteFooter />
+      </body>
     </html>
   );
 }
