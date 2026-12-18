@@ -155,8 +155,15 @@ export default function SmartInquiryForm({
 
   return (
     <form onSubmit={handleSubmit} className={`smart-form ${compact ? "smart-form-compact" : ""}`}>
+      <div className="form-header">
+        <div>
+          <h3>Start a conversation</h3>
+          <p>Select your role to tailor the brief.</p>
+        </div>
+        <span className="form-sla">24h reply</span>
+      </div>
+
       <div className="role-selector">
-        <span className="field-label">I AM A...</span>
         <div className="role-pills" role="tablist" aria-label="Select your role">
           {ROLES.map((r) => (
             <button
@@ -175,6 +182,8 @@ export default function SmartInquiryForm({
           ))}
         </div>
       </div>
+
+      <div className="form-section-title">01 · Contact Information</div>
 
       <div className="form-grid">
         <label>
@@ -200,6 +209,10 @@ export default function SmartInquiryForm({
             onChange={(e) => setContact(e.target.value)}
           />
         </label>
+
+        <div className="full form-section-title" style={{ marginTop: 8 }}>
+          02 · {role === "brand" ? "Campaign Brief" : role === "promoter" ? "Event & Production Specs" : "Profile & Representation"}
+        </div>
 
         {role === "brand" && (
           <>
@@ -365,7 +378,7 @@ export default function SmartInquiryForm({
       )}
 
       <div className="form-actions">
-        <button type="submit" className="btn btn-primary btn-full">
+        <button type="submit" className="btn btn-primary btn-full btn-submit">
           {role === "talent"
             ? "Submit Roster Application"
             : role === "promoter"
@@ -373,6 +386,9 @@ export default function SmartInquiryForm({
             : "Request Media Kits & Talent Proposal"}{" "}
           <span>→</span>
         </button>
+        <p className="form-footnote">
+          Direct desk review · Zero spam · All briefs are kept confidential.
+        </p>
       </div>
     </form>
   );
