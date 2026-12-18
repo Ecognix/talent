@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CASE_STUDIES, PILLARS, ROSTER } from "../lib/data";
+import { PARTNERED_BRANDS, PILLARS, ROSTER, TALENT_PORTFOLIOS } from "../lib/data";
 
 export default function HomePage() {
   const featuredRoster = ROSTER.slice(0, 3);
@@ -13,12 +13,12 @@ export default function HomePage() {
         <div className="wrap hero-inner">
           <div className="hero-copy">
             <h1>
-              Representing Creators.
+              Representing Talent.
               <br />
               <em>Scaling Brand Culture.</em>
             </h1>
             <p className="hero-sub">
-              360° talent management, influencer marketing, brand sponsorships, and live bookings for creators, artists, and brands across India.
+              360° creator, influencer &amp; artist management across all niches—plus dedicated live concert &amp; event production across India.
             </p>
             <div className="hero-actions">
               <Link href="/contact?role=brand" className="btn btn-primary">
@@ -31,7 +31,7 @@ export default function HomePage() {
             <div className="hero-metrics">
               <div>
                 <strong>360°</strong>
-                <span>TALENT &amp; BRAND HOUSE</span>
+                <span>ALL-NICHE MANAGEMENT</span>
               </div>
               <div>
                 <strong>PAN-INDIA</strong>
@@ -47,12 +47,12 @@ export default function HomePage() {
           <div className="hero-visual">
             <div className="stage-card">
               <img
-                src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1100&q=85"
-                alt="Creator production and talent representation at Vani House"
+                src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1100&q=85"
+                alt="Editorial creator and talent representation at Vani House"
               />
               <div className="stage-overlay">
-                <span className="stage-pill">INFLUENCER MARKETING &amp; TALENT DESK</span>
-                <strong>From Brand Rate Cards to High-Converting Campaigns.</strong>
+                <span className="stage-pill">CREATORS · INFLUENCERS · ARTISTS</span>
+                <strong>Online Sponsorships, Brand Deals &amp; 360° Representation.</strong>
               </div>
             </div>
           </div>
@@ -64,51 +64,51 @@ export default function HomePage() {
         <div className="ticker-track">
           <span>360° TALENT MANAGEMENT</span>
           <i>✦</i>
-          <span>INFLUENCER MARKETING</span>
+          <span>CREATOR &amp; INFLUENCER REPRESENTATION</span>
           <i>✦</i>
-          <span>BRAND DEALS &amp; SPONSORSHIPS</span>
+          <span>ONLINE BRAND SPONSORSHIPS</span>
           <i>✦</i>
-          <span>CREATOR REPRESENTATION</span>
+          <span>ALL-NICHE ROSTER</span>
           <i>✦</i>
-          <span>LIVE BOOKINGS &amp; APPEARANCES</span>
+          <span>LIVE CONCERTS &amp; TOURING</span>
           <i>✦</i>
           <span>360° TALENT MANAGEMENT</span>
           <i>✦</i>
-          <span>INFLUENCER MARKETING</span>
+          <span>CREATOR &amp; INFLUENCER REPRESENTATION</span>
           <i>✦</i>
-          <span>BRAND DEALS &amp; SPONSORSHIPS</span>
+          <span>ONLINE BRAND SPONSORSHIPS</span>
           <i>✦</i>
-          <span>CREATOR REPRESENTATION</span>
+          <span>ALL-NICHE ROSTER</span>
           <i>✦</i>
-          <span>LIVE BOOKINGS &amp; APPEARANCES</span>
+          <span>LIVE CONCERTS &amp; TOURING</span>
           <i>✦</i>
         </div>
       </div>
 
-      {/* DUAL-PILLAR OVERVIEW */}
+      {/* TWO SEPARATE SERVICES */}
       <section className="section wrap">
         <div className="section-head">
           <div>
             <h2>
-              Two pillars.
+              Two dedicated services.
               <br />
-              <em>One talent house.</em>
+              <em>One entertainment house.</em>
             </h2>
           </div>
           <Link href="/services" className="text-link">
-            Explore all services <span>→</span>
+            Explore both services <span>→</span>
           </Link>
         </div>
 
         <div className="pillar-overview-grid">
           <article className="pillar-overview-card">
-            <span className="tab-kicker">CORE PILLAR 01</span>
+            <span className="tab-kicker">PRIMARY SERVICE 01</span>
             <h3>{PILLARS.talent.label}</h3>
             <p>{PILLARS.talent.subtitle}</p>
             <ul className="clean-list">
-              <li>Influencer marketing, rate cards, usage rights &amp; ASCI compliance</li>
+              <li>Online sponsorships, rate cards, usage rights &amp; ASCI compliance</li>
               <li>PR gatekeeping, content ops &amp; 30–60 day payout tracking</li>
-              <li>Brand ambassadorships, commercials &amp; creator collaborations</li>
+              <li>Creators, actors, comedians, athletes, podcasters &amp; artists</li>
             </ul>
             <Link href="/services#talent" className="text-link">
               View Talent Management Scope <span>→</span>
@@ -116,16 +116,16 @@ export default function HomePage() {
           </article>
 
           <article className="pillar-overview-card">
-            <span className="tab-kicker">PILLAR 02</span>
+            <span className="tab-kicker">SEPARATE SERVICE 02</span>
             <h3>{PILLARS.live.label}</h3>
             <p>{PILLARS.live.subtitle}</p>
             <ul className="clean-list">
               <li>Artist booking, campus pro-nights &amp; hospitality riders</li>
-              <li>Brand sponsorships &amp; creator-led launch activations</li>
-              <li>On-ground production support in Guwahati, Assam &amp; India</li>
+              <li>Concert sponsorships &amp; creator-led ticketing hype</li>
+              <li>On-ground stage, sound &amp; production in Guwahati &amp; pan-India</li>
             </ul>
             <Link href="/services#live" className="text-link">
-              View Live &amp; Activations Scope <span>→</span>
+              View Concert Management Scope <span>→</span>
             </Link>
           </article>
         </div>
@@ -137,7 +137,7 @@ export default function HomePage() {
           <div className="section-head">
             <div>
               <h2>
-                Creators &amp; artists
+                Talent across every niche
                 <br />
                 <em>moving culture.</em>
               </h2>
@@ -185,33 +185,43 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* SELECTED WORK PREVIEW */}
+      {/* PARTNERED BRANDS & TALENT PORTFOLIOS PREVIEW */}
       <section className="section wrap">
         <div className="section-head">
           <div>
             <h2>
-              Influencer campaigns &amp;
+              Partnered brands &amp;
               <br />
-              <em>artist portfolios.</em>
+              <em>talent portfolios.</em>
             </h2>
           </div>
           <Link href="/work" className="text-link">
-            View portfolio work <span>→</span>
+            Explore brands &amp; portfolios <span>→</span>
           </Link>
         </div>
 
+        <div className="brands-grid" style={{ marginBottom: 42 }}>
+          {PARTNERED_BRANDS.slice(0, 3).map((b) => (
+            <article key={b.name} className="brand-partner-card">
+              <span className="tab-kicker">{b.category}</span>
+              <h3>{b.name}</h3>
+              <p>{b.type}</p>
+            </article>
+          ))}
+        </div>
+
         <div className="cases-grid">
-          {CASE_STUDIES.map((cs) => (
-            <Link key={cs.id} href={`/work?case=${cs.id}`} className="case-card">
+          {TALENT_PORTFOLIOS.map((tp) => (
+            <Link key={tp.id} href={`/work?portfolio=${tp.id}`} className="case-card">
               <div className="case-image">
-                <img src={cs.image} alt={cs.title} loading="lazy" />
-                <span className="case-tag">{cs.tag}</span>
+                <img src={tp.image} alt={tp.title} loading="lazy" />
+                <span className="case-tag">{tp.tag}</span>
               </div>
               <div className="case-body">
-                <div className="case-metric">{cs.metricHighlight}</div>
-                <h3>{cs.title}</h3>
-                <p>{cs.subtitle}</p>
-                <span className="text-link">View Portfolio Case →</span>
+                <div className="case-metric">{tp.metricHighlight}</div>
+                <h3>{tp.title}</h3>
+                <p>{tp.subtitle}</p>
+                <span className="text-link">View Portfolio →</span>
               </div>
             </Link>
           ))}

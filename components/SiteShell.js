@@ -8,14 +8,7 @@ import { BRAND, LEGAL_DOCS } from "../lib/data";
 export function BrandMark() {
   return (
     <Link href="/" className="brand" aria-label="Vani House home">
-      <span className="brand-mark" aria-hidden="true">
-        <i />
-        <i />
-      </span>
-      <span>
-        VANI HOUSE
-        <small>360° TALENT &amp; BRAND HOUSE</small>
-      </span>
+      <img src="/logo.png" alt="Vani House" className="brand-logo" />
     </Link>
   );
 }
@@ -91,7 +84,7 @@ export function SiteHeader() {
             Roster
           </Link>
           <Link href="/work" aria-current={pathname === "/work" ? "page" : undefined} onClick={() => setMobileOpen(false)}>
-            Work
+            Portfolios &amp; Brands
           </Link>
           <Link href="/partners" aria-current={pathname === "/partners" ? "page" : undefined} onClick={() => setMobileOpen(false)}>
             For Brands &amp; Promoters
@@ -147,7 +140,7 @@ export function SiteFooter() {
               <Link href="/services#talent">Talent Management</Link>
               <Link href="/services#live">Live Concerts &amp; Touring</Link>
               <Link href="/roster">Talent Roster</Link>
-              <Link href="/work">Selected Work</Link>
+              <Link href="/work">Portfolios &amp; Brands</Link>
               <Link href="/partners">For Brands &amp; Promoters</Link>
             </div>
 

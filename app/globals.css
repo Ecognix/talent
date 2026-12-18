@@ -109,7 +109,7 @@ p { line-height: 1.68; }
   border-bottom-color: rgba(255, 255, 255, 0.28);
 }
 
-/* Header & Navigation */
+/* Header & Navigation (Black Header) */
 .site-header {
   position: fixed;
   top: 0;
@@ -117,9 +117,10 @@ p { line-height: 1.68; }
   right: 0;
   width: 100%;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(10, 10, 12, 0.96);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
+  color: #FFFFFF;
 }
 .header-inner {
   width: min(1400px, calc(100% - 88px));
@@ -133,38 +134,17 @@ p { line-height: 1.68; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  font-weight: 800;
-  font-size: 1.06rem;
-  letter-spacing: -0.04em;
-  line-height: 1;
-}
-.brand small {
-  display: block;
-  font-size: 0.48rem;
-  letter-spacing: 0.22em;
-  color: var(--muted);
-  margin-top: 4px;
-  font-weight: 700;
-}
-.brand-mark {
-  width: 34px;
-  height: 34px;
-  background: var(--dark);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 3px;
-  transform: rotate(-8deg);
   flex: none;
 }
-.brand-mark i {
-  width: 3px;
-  height: 15px;
-  background: var(--accent);
-  transform: skew(-18deg);
+.brand-logo {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+  display: block;
 }
-.brand-mark i:nth-child(2) { height: 21px; }
+.footer .brand-logo {
+  height: 52px;
+}
 
 .nav {
   display: flex;
@@ -175,7 +155,7 @@ p { line-height: 1.68; }
 }
 .nav > a,
 .nav-drop-btn {
-  color: var(--muted);
+  color: #D4D4D8;
   background: none;
   border: 0;
   padding: 8px 0;
@@ -188,7 +168,7 @@ p { line-height: 1.68; }
 .nav > a[aria-current="page"],
 .nav-drop-btn:hover,
 .nav-drop-btn.active {
-  color: var(--ink);
+  color: #FFFFFF;
 }
 .nav-cta { padding: 12px 18px; font-size: 0.8rem; }
 
@@ -198,8 +178,8 @@ p { line-height: 1.68; }
   top: 100%;
   left: -12px;
   width: 280px;
-  background: #FFFFFF;
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.12);
+  background: #141418;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
   padding: 8px;
   display: none;
   flex-direction: column;
@@ -210,12 +190,12 @@ p { line-height: 1.68; }
 .nav-drop-menu a {
   display: block;
   padding: 12px 14px;
-  color: var(--ink);
+  color: #FFFFFF;
   transition: background 0.18s;
 }
-.nav-drop-menu a:hover { background: var(--surface); }
+.nav-drop-menu a:hover { background: #1F1F26; }
 .nav-drop-menu strong { display: block; font-size: 0.86rem; }
-.nav-drop-menu small { display: block; font-size: 0.74rem; color: var(--muted); margin-top: 3px; }
+.nav-drop-menu small { display: block; font-size: 0.74rem; color: var(--muted-light); margin-top: 3px; }
 
 .menu-toggle { display: none; }
 
@@ -1135,13 +1115,38 @@ main { padding-top: 82px; }
 .case-numbers small { display: block; font-size: 0.62rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
 .case-numbers strong { display: block; font-size: 1rem; margin-top: 5px; color: var(--accent); }
 
+/* Partnered Brands & Dark Portfolio Cards */
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.brand-partner-card {
+  background: var(--surface);
+  padding: 28px 30px;
+  transition: transform 0.2s, background 0.2s;
+}
+.brand-partner-card:hover {
+  transform: translateY(-3px);
+  background: var(--surface-hover);
+}
+.brand-partner-card h3 { font-size: 1.35rem; margin-bottom: 6px; }
+.brand-partner-card p { color: var(--muted); font-size: 0.88rem; }
+
+.case-card-dark {
+  background: var(--dark-surface);
+  color: #FFFFFF;
+}
+.case-card-dark:hover { background: #1B1B22; }
+.case-card-dark p { color: var(--muted-light); }
+
 /* Responsive */
 @media (max-width: 1120px) {
   .wrap, .header-inner { width: calc(100% - 48px); }
   .hero-inner { grid-template-columns: 1fr; gap: 40px; }
   .stage-card { height: 400px; }
   .pillar-overview-grid, .services-grid-2, .timeline-grid-2 { grid-template-columns: 1fr; }
-  .roster-grid-3, .cases-grid { grid-template-columns: 1fr 1fr; }
+  .roster-grid-3, .cases-grid, .brands-grid { grid-template-columns: 1fr 1fr; }
   .inquiry-layout, .faq-layout { grid-template-columns: 1fr; gap: 36px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -1161,7 +1166,7 @@ main { padding-top: 82px; }
     left: 8px;
     right: 8px;
     height: 2px;
-    background: var(--ink);
+    background: #FFFFFF;
     transition: transform 0.25s, top 0.25s;
   }
   .menu-toggle span:first-child { top: 17px; }
@@ -1175,27 +1180,27 @@ main { padding-top: 82px; }
     top: 82px;
     left: 0;
     right: 0;
-    background: #FFFFFF;
+    background: #0A0A0C;
     padding: 20px 24px 28px;
     flex-direction: column;
     align-items: stretch;
     gap: 4px;
-    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.14);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
   }
   .nav.open { display: flex; }
   .nav > a,
   .nav-drop-btn {
     padding: 13px 0;
-    border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--line-dark);
     width: 100%;
     justify-content: space-between;
-    color: var(--ink);
+    color: #FFFFFF;
   }
   .nav-drop-menu {
     position: static;
     width: 100%;
     box-shadow: none;
-    background: var(--surface);
+    background: #141418;
     margin: 6px 0 10px;
   }
   .nav-cta { margin-top: 14px; width: 100%; }
@@ -1204,13 +1209,14 @@ main { padding-top: 82px; }
 @media (max-width: 720px) {
   .wrap, .header-inner { width: calc(100% - 36px); }
   .header-inner { height: 70px; }
+  .brand-logo { height: 38px; }
   main { padding-top: 70px; }
   .nav { top: 70px; }
   .section { padding: 72px 0; }
   .section-tight { padding: 12px 0 72px; }
   .inner-hero { padding: 52px 0 24px; }
   .section-head { flex-direction: column; align-items: flex-start; gap: 16px; }
-  .pillar-tabs, .roster-grid-3, .cases-grid { grid-template-columns: 1fr; }
+  .pillar-tabs, .roster-grid-3, .cases-grid, .brands-grid { grid-template-columns: 1fr; }
   .roster-overlay { opacity: 1; background: linear-gradient(180deg, transparent 55%, rgba(10, 10, 12, 0.65) 100%); }
   .roster-overlay .btn { display: none; }
   .roster-mobile-cta { display: block; }
