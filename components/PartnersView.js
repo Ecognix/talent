@@ -17,7 +17,7 @@ export default function PartnersView() {
           <em>&amp; Talent.</em>
         </h1>
         <p className="inner-sub">
-          Structured workflows, transparent commercial terms, and reliable on-ground execution across Guwahati, Northeast India, and pan-India.
+          Structured workflows, transparent commercial terms, and reliable brand &amp; talent execution across Guwahati, Assam, and pan-India.
         </p>
       </section>
 
@@ -68,7 +68,7 @@ export default function PartnersView() {
               <em>Before we sign.</em>
             </h2>
             <p className="section-desc" style={{ marginTop: 18 }}>
-              Transparent commissions, ASCI-compliant brand contracts, and reliable Northeast &amp; national payouts.
+              Transparent commissions, ASCI-compliant brand contracts, and reliable pan-India payouts.
             </p>
             <Link href="/contact" className="btn btn-primary" style={{ marginTop: 28 }}>
               Start an Inquiry →

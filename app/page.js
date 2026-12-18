@@ -13,12 +13,12 @@ export default function HomePage() {
         <div className="wrap hero-inner">
           <div className="hero-copy">
             <h1>
-              Representing Culture.
+              Representing Creators.
               <br />
-              <em>Producing the Stage.</em>
+              <em>Scaling Brand Culture.</em>
             </h1>
             <p className="hero-sub">
-              The commercial, creative, and live-execution backbone for creators, artists, celebrities, brands, and concert promoters.
+              360° talent management, influencer marketing, brand sponsorships, and live bookings for creators, artists, and brands across India.
             </p>
             <div className="hero-actions">
               <Link href="/contact?role=brand" className="btn btn-primary">
@@ -31,15 +31,15 @@ export default function HomePage() {
             <div className="hero-metrics">
               <div>
                 <strong>360°</strong>
-                <span>TALENT &amp; STAGE HOUSE</span>
+                <span>TALENT &amp; BRAND HOUSE</span>
               </div>
               <div>
-                <strong>NE + IN</strong>
-                <span>REGIONAL &amp; NATIONAL</span>
+                <strong>PAN-INDIA</strong>
+                <span>CREATOR &amp; BRAND REACH</span>
               </div>
               <div>
                 <strong>48 HRS</strong>
-                <span>PROPOSAL TURNAROUND</span>
+                <span>MEDIA KIT TURNAROUND</span>
               </div>
             </div>
           </div>
@@ -47,12 +47,12 @@ export default function HomePage() {
           <div className="hero-visual">
             <div className="stage-card">
               <img
-                src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?auto=format&fit=crop&w=1100&q=85"
-                alt="Live concert stage lighting and crowd at Vani House production"
+                src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1100&q=85"
+                alt="Creator production and talent representation at Vani House"
               />
               <div className="stage-overlay">
-                <span className="stage-pill">COMMERCIALS &amp; LIVE STAGES</span>
-                <strong>From Brand Rate Cards to Sold-Out Line Arrays.</strong>
+                <span className="stage-pill">INFLUENCER MARKETING &amp; TALENT DESK</span>
+                <strong>From Brand Rate Cards to High-Converting Campaigns.</strong>
               </div>
             </div>
           </div>
@@ -64,23 +64,23 @@ export default function HomePage() {
         <div className="ticker-track">
           <span>360° TALENT MANAGEMENT</span>
           <i>✦</i>
-          <span>LIVE CONCERT PRODUCTION</span>
+          <span>INFLUENCER MARKETING</span>
           <i>✦</i>
-          <span>BRAND SPONSORSHIPS</span>
+          <span>BRAND DEALS &amp; SPONSORSHIPS</span>
           <i>✦</i>
-          <span>ARTIST BOOKINGS &amp; TOURING</span>
+          <span>CREATOR REPRESENTATION</span>
           <i>✦</i>
-          <span>CREATOR TICKETING ENGINE</span>
+          <span>LIVE BOOKINGS &amp; APPEARANCES</span>
           <i>✦</i>
           <span>360° TALENT MANAGEMENT</span>
           <i>✦</i>
-          <span>LIVE CONCERT PRODUCTION</span>
+          <span>INFLUENCER MARKETING</span>
           <i>✦</i>
-          <span>BRAND SPONSORSHIPS</span>
+          <span>BRAND DEALS &amp; SPONSORSHIPS</span>
           <i>✦</i>
-          <span>ARTIST BOOKINGS &amp; TOURING</span>
+          <span>CREATOR REPRESENTATION</span>
           <i>✦</i>
-          <span>CREATOR TICKETING ENGINE</span>
+          <span>LIVE BOOKINGS &amp; APPEARANCES</span>
           <i>✦</i>
         </div>
       </div>
@@ -92,7 +92,7 @@ export default function HomePage() {
             <h2>
               Two pillars.
               <br />
-              <em>One entertainment house.</em>
+              <em>One talent house.</em>
             </h2>
           </div>
           <Link href="/services" className="text-link">
@@ -102,13 +102,13 @@ export default function HomePage() {
 
         <div className="pillar-overview-grid">
           <article className="pillar-overview-card">
-            <span className="tab-kicker">PILLAR 01</span>
+            <span className="tab-kicker">CORE PILLAR 01</span>
             <h3>{PILLARS.talent.label}</h3>
             <p>{PILLARS.talent.subtitle}</p>
             <ul className="clean-list">
-              <li>Commercials, rate cards, usage rights &amp; ASCI compliance</li>
+              <li>Influencer marketing, rate cards, usage rights &amp; ASCI compliance</li>
               <li>PR gatekeeping, content ops &amp; 30–60 day payout tracking</li>
-              <li>College fests, corporate appearances &amp; brand collaborations</li>
+              <li>Brand ambassadorships, commercials &amp; creator collaborations</li>
             </ul>
             <Link href="/services#talent" className="text-link">
               View Talent Management Scope <span>→</span>
@@ -120,12 +120,12 @@ export default function HomePage() {
             <h3>{PILLARS.live.label}</h3>
             <p>{PILLARS.live.subtitle}</p>
             <ul className="clean-list">
-              <li>Artist booking, Northeast tour routing &amp; rider fulfillment</li>
-              <li>Full on-ground stage, line-array sound, LED &amp; licensing</li>
-              <li>Title sponsorships &amp; creator-led ticketing hype engine</li>
+              <li>Artist booking, campus pro-nights &amp; hospitality riders</li>
+              <li>Brand sponsorships &amp; creator-led launch activations</li>
+              <li>On-ground production support in Guwahati, Assam &amp; India</li>
             </ul>
             <Link href="/services#live" className="text-link">
-              View Live Concert Scope <span>→</span>
+              View Live &amp; Activations Scope <span>→</span>
             </Link>
           </article>
         </div>
@@ -137,7 +137,7 @@ export default function HomePage() {
           <div className="section-head">
             <div>
               <h2>
-                Voices &amp; performers
+                Creators &amp; artists
                 <br />
                 <em>moving culture.</em>
               </h2>
@@ -190,13 +190,13 @@ export default function HomePage() {
         <div className="section-head">
           <div>
             <h2>
-              Sold-out nights &amp;
+              Influencer campaigns &amp;
               <br />
-              <em>high-converting campaigns.</em>
+              <em>artist portfolios.</em>
             </h2>
           </div>
           <Link href="/work" className="text-link">
-            View case studies <span>→</span>
+            View portfolio work <span>→</span>
           </Link>
         </div>
 
@@ -211,7 +211,7 @@ export default function HomePage() {
                 <div className="case-metric">{cs.metricHighlight}</div>
                 <h3>{cs.title}</h3>
                 <p>{cs.subtitle}</p>
-                <span className="text-link">Read Case Study →</span>
+                <span className="text-link">View Portfolio Case →</span>
               </div>
             </Link>
           ))}

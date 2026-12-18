@@ -14,7 +14,7 @@ export function BrandMark() {
       </span>
       <span>
         VANI HOUSE
-        <small>TALENT &amp; LIVE CONCERT HOUSE</small>
+        <small>360° TALENT &amp; BRAND HOUSE</small>
       </span>
     </Link>
   );
@@ -138,7 +138,7 @@ export function SiteFooter() {
             <div>
               <BrandMark />
               <p className="footer-about">
-                Boutique 360° talent representation, brand sponsorships, and live concert production house. {BRAND.location}.
+                Boutique 360° talent representation, influencer marketing, brand sponsorships, and live bookings. {BRAND.location}.
               </p>
             </div>
 

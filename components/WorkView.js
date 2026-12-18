@@ -25,10 +25,10 @@ export default function WorkView() {
     <>
       <section className="inner-hero wrap">
         <h1>
-          Selected <em>Work.</em>
+          Creator &amp; Artist <em>Portfolios.</em>
         </h1>
         <p className="inner-sub">
-          Sold-out live nights, regional college tours, and high-converting creator campaigns across Northeast India and pan-India.
+          High-converting influencer marketing campaigns, D2C product launches, and artist brand endorsements across India.
         </p>
       </section>
 

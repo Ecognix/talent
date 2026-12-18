@@ -2,17 +2,17 @@ import "./globals.css";
 import { SiteHeader, SiteFooter } from "../components/SiteShell";
 
 export const metadata = {
-  title: "Vani House | 360° Talent Management & Live Concert House · Guwahati & Pan-India",
+  title: "Vani House | 360° Talent Management & Influencer Marketing · India",
   description:
-    "Vani House is a boutique 360° talent management, influencer agency, artist booking, and live concert production house headquartered in Guwahati, Northeast India, operating pan-India.",
+    "Vani House is a boutique 360° talent management, influencer marketing, creator representation, and live booking house headquartered in Guwahati, Assam, operating across India.",
   keywords: [
     "Vani House",
-    "talent management Guwahati",
-    "influencer agency Northeast India",
-    "artist booking Assam",
-    "live concert production Guwahati",
+    "talent management India",
+    "influencer marketing agency India",
+    "creator management Guwahati",
+    "brand sponsorships India",
     "celebrity management India",
-    "brand sponsorships Northeast",
+    "artist booking Assam",
   ],
 };
 

@@ -220,8 +220,8 @@ export default function SmartInquiryForm({
               <span>CAMPAIGN GOAL</span>
               <select value={campaignGoal} onChange={(e) => setCampaignGoal(e.target.value)}>
                 <option>Product Launch &amp; Awareness</option>
-                <option>Regional D2C Conversion &amp; Whitelisting</option>
-                <option>Concert / College Fest Sponsorship</option>
+                <option>Pan-India D2C Conversion &amp; Whitelisting</option>
+                <option>Influencer Sponsorship &amp; Event Activation</option>
                 <option>Long-Term Brand Ambassador</option>
               </select>
             </label>
@@ -336,7 +336,7 @@ export default function SmartInquiryForm({
               <span>CITY</span>
               <input
                 type="text"
-                placeholder="e.g. Guwahati / Shillong / Mumbai"
+                placeholder="e.g. Guwahati / Mumbai / Delhi"
                 value={talentCity}
                 onChange={(e) => setTalentCity(e.target.value)}
               />

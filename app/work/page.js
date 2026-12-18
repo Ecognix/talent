@@ -1,8 +1,8 @@
 import WorkView from "../../components/WorkView";
 
 export const metadata = {
-  title: "Selected Work | Vani House — Concerts & Creator Campaigns",
-  description: "Explore Vani House's sold-out concerts, Northeast college pro-nights, and D2C creator campaigns.",
+  title: "Creator & Artist Portfolios | Vani House — Brand Campaigns",
+  description: "Explore Vani House's influencer marketing campaigns, D2C launches, and artist brand endorsements across India.",
 };
 
 export default function WorkPage() {
